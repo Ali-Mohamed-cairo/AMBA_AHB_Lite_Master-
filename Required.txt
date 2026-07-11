@@ -1,0 +1,14 @@
+
+Multi lite not important
+
+HMAslock not important
+
+Locked transfers not important
+
+Transfer size support up to word (32 bit), state what you will do case more than 32 bit. 
+
+Burst operation (single, increment) only. 
+
+Burst termination not important. 
+
+Protection not important.
